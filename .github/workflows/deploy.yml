@@ -30,4 +30,4 @@ jobs:
           push: true
           tags: |
             harbor.henriquesf.me/populi/populi:${{ github.sha }}
-            registry.henriquesf.me/populi/populi:latest
+            harbor.henriquesf.me/populi/populi:latest
